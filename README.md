@@ -21,9 +21,7 @@ I transform complex ideas into high-performance digital experiences. Currently f
 
 ---
 
-### 📊 GitHub Stats:
-![Sandaru's GitHub stats](https://github-readme-stats.vercel.app/api?username=OffxSandaru&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=OffxSandaru&layout=compact&theme=tokyonight)
+
 
 ---
 
