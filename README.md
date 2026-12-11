@@ -16,7 +16,7 @@
 
 ### Architectural Focus & Philosophy
 
-I build high-precision, self-contained digital products designed around deterministic logic, strict security boundaries, and minimalist interfaces—eliminating unnecessary bloat and cloud dependency wherever local execution excels.
+I build high-precision, self-contained digital products designed around deterministic logic, strict security boundaries, and minimalist interfaces eliminating unnecessary bloat and cloud dependency wherever local execution excels.
 
 ---
 
